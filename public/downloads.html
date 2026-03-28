@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KontaPRO - Downloads v27.7</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: white;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { text-align: center; margin-bottom: 10px; font-size: 2.5rem; }
+        .subtitle { text-align: center; color: #94a3b8; margin-bottom: 40px; }
+        .downloads { display: grid; gap: 20px; }
+        .download-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 24px;
+        }
+        .card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+        .badge { background: #10b981; color: white; padding: 4px 10px; border-radius: 100px; font-size: 0.75rem; font-weight: 600; }
+        .badge.source { background: #3b82f6; }
+        .badge.new { background: #ef4444; }
+        h3 { font-size: 1.25rem; }
+        .description { color: #94a3b8; margin-bottom: 16px; line-height: 1.6; }
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, #10b981 0%, #14b8a6 100%);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+        .download-btn:hover { transform: translateY(-2px); }
+        .download-btn.blue { background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%); }
+        .date { font-size: 0.85rem; color: #64748b; margin-top: 8px; }
+        .instructions {
+            background: rgba(59,130,246,0.1);
+            border: 1px solid rgba(59,130,246,0.3);
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        .instructions h3 { color: #60a5fa; margin-bottom: 12px; }
+        .instructions ol { margin-left: 20px; line-height: 1.8; }
+        .instructions code { background: rgba(0,0,0,0.3); padding: 2px 8px; border-radius: 4px; }
+        .features { background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.3); border-radius: 12px; padding: 20px; margin-top: 20px; }
+        .features h3 { color: #10b981; margin-bottom: 12px; }
+        .features ul { margin-left: 20px; line-height: 1.8; color: #94a3b8; }
+        .calc-demo { background: rgba(249,115,22,0.1); border: 1px solid rgba(249,115,22,0.3); border-radius: 12px; padding: 20px; margin-top: 20px; }
+        .calc-demo h3 { color: #fb923c; margin-bottom: 12px; }
+        .calc-demo .example { background: rgba(0,0,0,0.2); padding: 10px; border-radius: 6px; margin: 8px 0; font-family: monospace; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧮 KontaPRO</h1>
+        <p class="subtitle">Gestão de Finanças Pessoais - Downloads v29.2</p>
+        
+        <div class="downloads">
+            <div class="download-card">
+                <div class="card-header">
+                    <span class="badge">BUILD</span>
+                    <h3>Versão para Deploy</h3>
+                    <span class="badge new">v29.2</span>
+                </div>
+                <p class="description">
+                    Ficheiros compilados prontos para deploy (Netlify/Vercel) ou servidor estático. Basta extrair e hospedar!
+                    <br><strong>Tamanho:</strong> 8.1 MB
+                </p>
+                <a href="/downloads/kontapro_build.zip" class="download-btn" download>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                    Download BUILD (8.1 MB)
+                </a>
+                <p class="date">25/03/2026 - v29.2 Categories Modular + Budgets</p>
+            </div>
+            
+            <div class="download-card">
+                <div class="card-header">
+                    <span class="badge source">SOURCE</span>
+                    <h3>Frontend Source</h3>
+                    <span class="badge new">v29.1</span>
+                </div>
+                <p class="description">
+                    Código fonte do frontend React. Requer Node.js e yarn para desenvolvimento.
+                    <br><strong>Tamanho:</strong> 6.1 MB
+                </p>
+                <a href="/downloads/kontapro_frontend_source.zip" class="download-btn blue" download>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                    Download Frontend Source (6.1 MB)
+                </a>
+                <p class="date">25/03/2026 - v29.1 Modular + Sync Safe</p>
+            </div>
+            
+            <div class="download-card">
+                <div class="card-header">
+                    <span class="badge source">SOURCE</span>
+                    <h3>Full Source (Frontend + Backend)</h3>
+                    <span class="badge new">v29.1</span>
+                </div>
+                <p class="description">
+                    Código fonte completo da aplicação (frontend + backend + configurações).
+                    <br><strong>Tamanho:</strong> 20 MB
+                </p>
+                <a href="/downloads/kontapro_full_source.zip" class="download-btn blue" download>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                    Download Full Source (20 MB)
+                </a>
+                <p class="date">25/03/2026 - v29.1 código completo modular</p>
+            </div>
+        </div>
+        
+        <div class="calc-demo">
+            <h3>🧮 Nova Funcionalidade: Calculadora!</h3>
+            <p style="margin-bottom: 12px;">Agora podes fazer contas directamente em qualquer campo numérico:</p>
+            <div class="example">100 + 50 = 150 €</div>
+            <div class="example">200 - 30 = 170 €</div>
+            <div class="example">50 × 2 = 100 €</div>
+            <div class="example">100 ÷ 4 = 25 €</div>
+            <p style="margin-top: 12px; font-size: 0.9rem;">✅ Funciona em: Transações, Ajustes de Conta, Orçamentos, e mais!</p>
+        </div>
+        
+        <div class="features">
+            <h3>✨ Novidades v29.2 (Categories Modular):</h3>
+            <ul>
+                <li><strong>📁 CategoriesPage Refatorada:</strong> 889 → 464 linhas (47.8% redução)</li>
+                <li><strong>🧠 useCategories Hook:</strong> Lógica isolada (239 linhas) - hierarquia, expansão, seleção</li>
+                <li><strong>🎨 CategoryCard Componente:</strong> UI pura recursiva (200 linhas) - suporta árvore hierárquica</li>
+                <li><strong>🔄 100% Reutilizável:</strong> CategoryCard usado em 4+ lugares (selectors, lists)</li>
+                <li><strong>🌳 Hierarquia Visual:</strong> Suporta 3 níveis (pai > filho > neto) com padding dinâmico</li>
+                <li><strong>✅ Base v29.1:</strong> BudgetsPage modular + proteção sync + 100% traduzível</li>
+                <li><strong>🌍 17 novas traduções:</strong> 5 idiomas sincronizados (PT, EN, ES, FR, DE)</li>
+            </ul>
+        </div>
+        
+        <div class="instructions">
+            <h3>📖 Instalação Local (SOURCE):</h3>
+            <ol>
+                <li>Extrair o ZIP do SOURCE</li>
+                <li>Abrir terminal na pasta extraída</li>
+                <li>Executar: <code>yarn install</code> (instala dependências)</li>
+                <li>Executar: <code>yarn start</code> (inicia servidor de desenvolvimento)</li>
+                <li>Abrir <code>http://localhost:3000</code> no browser</li>
+            </ol>
+            <br>
+            <h3>🚀 Deploy (BUILD):</h3>
+            <ol>
+                <li>Extrair o ZIP do BUILD</li>
+                <li>Fazer upload da pasta <code>build/</code> para Netlify/Vercel</li>
+                <li>Ou usar qualquer servidor web estático (Apache, Nginx, etc.)</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
